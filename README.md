@@ -2,7 +2,7 @@
 
 NOIRSIGIL Server Kit — downloadable game server platform for games you create. Isolated server projects, players, database/tables, server code/rules, API keys, and leaderboards. Forge your realm. Rule your server.
 
-![NOIRSIGIL console](assets/media-generation-wide-16-9-screenshot-of-the-no-0-48a345cf-92eb-4d74-ad78-17ed35264bea.webp)
+![NOIRSIGIL console](assets/noirsigil-console.jpg)
 
 ![NOIRSIGIL launch poster](assets/media-generation-vertical-9-16-luxury-launch-pr-0-18e4da8f-76b6-48a3-a58b-c4192046006f.webp)
 
